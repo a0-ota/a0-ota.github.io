@@ -20,3 +20,18 @@ h1{margin:24px 0 0;font-size:clamp(76px,12vw,160px);line-height:.9;letter-spacin
 .contact{background:var(--deep);color:var(--snow)}.contact .section-label{color:var(--mist)}.contact .section-label span{color:var(--silver)}.contact h2{margin:0;font-size:clamp(42px,7vw,82px);line-height:1.05;letter-spacing:-.07em;font-weight:500}.contact .body-copy{color:var(--silver);max-width:480px}.contact .text-link{border-color:var(--mist)}.contact .text-link span{color:var(--mist)}
 .footer{min-height:120px;padding:30px 7vw;display:flex;align-items:center;justify-content:space-between;gap:20px}.footer p,.footer small{color:var(--slate);font-size:9px;letter-spacing:.13em}
 @media(max-width:760px){.site-header{height:68px;padding:0 6vw}.menu-toggle{display:block}.nav{display:none;position:absolute;z-index:5;top:68px;left:0;right:0;padding:25px 6vw;background:var(--snow);border-bottom:1px solid var(--line);flex-direction:column;gap:22px}.nav.open{display:flex}.hero{padding:35px 6vw 65px;grid-template-columns:1fr;gap:28px}.hero-photo{height:95vw;min-height:300px;max-height:520px}.hero-copy{padding:0}h1{font-size:100px;margin-top:18px}.hero-index{right:6vw;bottom:25px}.section{padding:70px 6vw;grid-template-columns:1fr;gap:35px}.section-heading{display:block}.music-panel,.journal-inner{align-items:flex-start;flex-direction:column;padding:26px}.platform-grid{grid-template-columns:1fr}.footer{padding:28px 6vw;flex-wrap:wrap}}
+.hero-photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #dce0e8;
+}
+
+.profile-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
